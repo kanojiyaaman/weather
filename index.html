@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="weather.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="page">
+<div class="main">
+    <div class="weather">
+        <h1>Weather App</h1>
+        <p>Get real-time weather updates for any city</p>
+    </div>
+    <div class="search-bar">
+        <input type="search"id="cityInput"placeholder="Enter city name">
+        <button id="searchBtn">Search</button>
+        <p id="loading">Loading...</p>
+    </div>
+<div class=main2>
+       <div class="section" id="weatherSection">
+    <div class="main-page "id="weatherCard">
+        <div class="icon">
+             <img id="weatherIcon" src="" alt="Weather Icon">
+        </div>
+          <div class="weather-details">
+        <div class="city-name">
+             <h2 id="cityName">City Name</h2>
+             
+             <p id="countryName">Country</p>
+        </div>
+        <div class="temperature">
+            
+             <h1 id="temperature">--°C</h1>
+
+    <p id="description">Weather Description</p>
+</div>
+</div>
+    </div>
+    <div class="info">
+
+    <div class="detail">
+        <div class="heading">
+            <i class="fa-solid fa-droplet"></i>
+            <h4>Humidity</h4>
+        </div>
+        <p id="humidity">-- %</p>
+    </div>
+
+    <div class="detail">
+        <div class="heading">
+            <i class="fa-solid fa-wind"></i>
+            <h4>Wind Speed</h4>
+        </div>
+        <p id="windspeed">-- m/s</p>
+    </div>
+
+    <div class="detail">
+        <div class="heading">
+            <i class="fa-solid fa-temperature-half"></i>
+            <h4>Feels Like</h4>
+        </div>
+        <p id="feelsLike">-- °C</p>
+    </div>
+
+    <div class="detail">
+        <div class="heading">
+            <i class="fa-solid fa-gauge-high"></i>
+            <h4>Pressure</h4>
+        </div>
+        <p id="pressure">-- hPa</p>
+    </div>
+
+    <div class="detail">
+        <div class="heading">
+            <i class="fa-solid fa-eye"></i>
+            <h4>Visibility</h4>
+        </div>
+        <p id="visibility">-- km</p>
+    </div>
+
+    <div class="detail">
+        <div class="heading">
+            <i class="fa-solid fa-sun"></i>
+            <h4>Sunrise</h4>
+        </div>
+        <p id="sunrise">--:--</p>
+    </div>
+
+    <div class="detail">
+        <div class="heading">
+            <i class="fa-solid fa-cloud-sun"></i>
+            <h4>Sunset</h4>
+        </div>
+        <p id="sunset">--:--</p>
+    </div>
+
+    <div class="detail">
+        <div class="heading">
+            <i class="fa-regular fa-clock"></i>
+            <h4>Local Time</h4>
+        </div>
+        <p id="localTime">--:--</p>
+        <p id="date">--/--/----</p>
+    </div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+<script src="script.js"></script>
+</html>
